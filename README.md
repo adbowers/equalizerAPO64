@@ -1,3 +1,9 @@
+> **This fork is superseded.** It is no longer maintained. Use
+> [115dkk/EqualizerAPO-XT](https://github.com/115dkk/EqualizerAPO-XT) instead: it descends from the same
+> [TheFireKahuna/equalizerAPO64](https://github.com/TheFireKahuna/equalizerAPO64) base and is actively developed,
+> with SIMD builds for x64 and ARM64, an auto-detecting installer, and many fixes this fork lacks.
+> The `1.4.2_5-fork.1` pre-release here is untested on hardware and will not be updated.
+
 # EqualizerAPO (double precision edition)
 
 This repo contains a modified 1.4.2 port of [EqualizerAPO](https://sourceforge.net/p/equalizerapo/) - a system wide equalizer for Windows, enhanced with double precision (64 bit) audio processing, expanded AVX support and a fully automated build pipeline using Visual Studio 2022.
